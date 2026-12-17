@@ -1,0 +1,11 @@
+{
+  "title": "Hermes Profile Transfer",
+  "subtitle": "Preview sandbox",
+  "icon": "./plugin-icon.png",
+  "iconFile": "docs/assets/plugin-icon.png",
+  "apiBase": "/api/plugins/hermes-profile-transfer",
+  "storageKey": "hermes-profile-transfer-preview",
+  "backend": {
+    "runtime": "static"
+  }
+}

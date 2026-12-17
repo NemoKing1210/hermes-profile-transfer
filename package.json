@@ -1,0 +1,32 @@
+{
+  "name": "hermes-profile-transfer",
+  "version": "1.0.3",
+  "private": true,
+  "type": "module",
+  "description": "Desktop half of the Hermes Profile Transfer plugin",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "build:check": "node scripts/build.mjs --check",
+    "test": "node scripts/test-js.mjs",
+    "lint": "eslint \"desktop/src/**/*.js\" \"preview/*.js\" \"scripts/**/*.mjs\" \"tests/js/**/*.js\" --no-error-on-unmatched-pattern",
+    "format": "prettier --write \"desktop/src/**\" \"preview/*.js\" \"preview/*.json\" \"scripts/**\" \"tests/js/**\" \"locales/*.json\" \"package.json\"",
+    "format:check": "prettier --check \"desktop/src/**\" \"preview/*.js\" \"preview/*.json\" \"scripts/**\" \"tests/js/**\" \"locales/*.json\"",
+    "i18n:check": "node scripts/i18n-check.mjs",
+    "i18n:report": "node scripts/i18n-check.mjs --report",
+    "preview": "hermes-preview dev",
+    "preview:open": "hermes-preview dev --open",
+    "preview:build": "hermes-preview build"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.12.0",
+    "@nemoking/hermes-plugin-preview": "^0.6.1",
+    "esbuild": "^0.25.0",
+    "eslint": "^9.12.0",
+    "prettier": "^3.3.0",
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

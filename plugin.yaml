@@ -1,0 +1,10 @@
+name: hermes-profile-transfer
+version: 1.0.3
+manifest_version: 2
+api_version: 1
+kind: standalone
+description: "Transfer Hermes profiles safely: pick profiles and content categories, export to .tar.gz or .zip, inspect archives before import, import into new profiles with secrets excluded by default, and review export history."
+author: NemoKing1210
+license: MIT
+homepage: https://github.com/NemoKing1210/hermes-profile-transfer
+tags: [desktop, profiles, export, import, backup, transfer, ui, i18n]

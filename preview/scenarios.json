@@ -1,0 +1,110 @@
+{
+  "$schema": "../node_modules/@nemoking/hermes-plugin-preview/schemas/scenarios.schema.json",
+  "scenarios": {
+    "demo": {
+      "label": "Demo profiles",
+      "description": "Default, work and personal profiles with a sample archive",
+      "profiles": [
+        {
+          "name": "default",
+          "displayName": "Main",
+          "description": "Default profile",
+          "sectionId": "core",
+          "sectionName": "Core",
+          "isDefault": true,
+          "path": "/home/demo/.hermes",
+          "exists": true,
+          "hasIdentity": true,
+          "hasSecrets": true,
+          "totalFiles": 42,
+          "totalBytes": 5242880,
+          "categories": {
+            "config": { "files": 4, "bytes": 24000 },
+            "memories": { "files": 2, "bytes": 3200 },
+            "skills": { "files": 18, "bytes": 120000 },
+            "plugins": { "files": 8, "bytes": 64000 },
+            "history": { "files": 12, "bytes": 4800000 },
+            "cron": { "files": 1, "bytes": 900 },
+            "workspace": { "files": 0, "bytes": 0 },
+            "customization": { "files": 3, "bytes": 12000 },
+            "secrets": { "files": 2, "bytes": 6400 }
+          }
+        },
+        {
+          "name": "work",
+          "displayName": "Work",
+          "description": "Work profile",
+          "sectionId": "clients",
+          "sectionName": "Clients",
+          "isDefault": false,
+          "path": "/home/demo/.hermes/profiles/work",
+          "exists": true,
+          "hasIdentity": true,
+          "hasSecrets": true,
+          "totalFiles": 24,
+          "totalBytes": 1048576,
+          "categories": {
+            "config": { "files": 3, "bytes": 14000 },
+            "memories": { "files": 1, "bytes": 1800 },
+            "skills": { "files": 8, "bytes": 52000 },
+            "plugins": { "files": 4, "bytes": 40000 },
+            "history": { "files": 5, "bytes": 900000 },
+            "cron": { "files": 1, "bytes": 700 },
+            "workspace": { "files": 2, "bytes": 21000 },
+            "customization": { "files": 1, "bytes": 500 },
+            "secrets": { "files": 2, "bytes": 4200 }
+          }
+        },
+        {
+          "name": "personal",
+          "displayName": "Personal",
+          "description": "Personal assistant",
+          "isDefault": false,
+          "path": "/home/demo/.hermes/profiles/personal",
+          "exists": true,
+          "hasIdentity": true,
+          "hasSecrets": false,
+          "totalFiles": 12,
+          "totalBytes": 64000,
+          "categories": {
+            "config": { "files": 2, "bytes": 6000 },
+            "memories": { "files": 2, "bytes": 2000 },
+            "skills": { "files": 4, "bytes": 18000 },
+            "plugins": { "files": 2, "bytes": 9000 },
+            "history": { "files": 0, "bytes": 0 },
+            "cron": { "files": 0, "bytes": 0 },
+            "workspace": { "files": 1, "bytes": 1200 },
+            "customization": { "files": 0, "bytes": 0 },
+            "secrets": { "files": 0, "bytes": 0 }
+          }
+        }
+      ],
+      "archiveProfiles": [
+        {
+          "sourceName": "work",
+          "displayName": "Work",
+          "description": "Work profile",
+          "sectionId": "clients",
+          "sectionName": "Clients",
+          "validName": true,
+          "targetExists": true,
+          "suggestedName": "work-imported",
+          "files": 12,
+          "bytes": 70000,
+          "hasSecrets": true,
+          "categories": {
+            "config": { "files": 3, "bytes": 14000 },
+            "memories": { "files": 1, "bytes": 1800 },
+            "skills": { "files": 8, "bytes": 52000 },
+            "plugins": { "files": 0, "bytes": 0 },
+            "history": { "files": 0, "bytes": 0 },
+            "cron": { "files": 0, "bytes": 0 },
+            "workspace": { "files": 0, "bytes": 0 },
+            "customization": { "files": 0, "bytes": 0 },
+            "secrets": { "files": 2, "bytes": 4200 }
+          }
+        }
+      ]
+    }
+  }
+}
