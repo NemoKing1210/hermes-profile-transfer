@@ -56,6 +56,12 @@ command palette (`Profile Transfer: open page`).
 The plugin has no Python runtime dependencies; its backend uses only the standard library and
 FastAPI, which Hermes provides.
 
+### Browser preview
+
+A static preview of the desktop page is published to GitHub Pages:
+<https://nemoking1210.github.io/hermes-profile-transfer/>. It is rebuilt on every push to `main` by
+`.github/workflows/pages.yml`; see [preview/README.md](preview/README.md) for local preview commands.
+
 ## How it works
 
 The desktop page calls the plugin backend through `ctx.rest`. The backend scans
@@ -106,8 +112,8 @@ npm run build:check
 npm run lint
 npm run format:check
 npm run i18n:check
-npm run preview         # live preview sandbox
-npm run preview:build   # static preview into dist/preview
+npm run preview         # live preview sandbox (http://127.0.0.1:4173)
+npm run preview:build   # static preview into dist/preview for GitHub Pages
 ```
 
 See [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/API.md](docs/API.md) and

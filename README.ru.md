@@ -47,6 +47,13 @@ hermes plugins install NemoKing1210/hermes-profile-transfer
 Откройте **Settings → Plugins**, включите **Profile Transfer** и перейдите на страницу из боковой
 панели или командной палитры.
 
+### Превью в браузере
+
+Статическое превью desktop-страницы опубликовано на GitHub Pages:
+<https://nemoking1210.github.io/hermes-profile-transfer/>. Оно пересобирается при каждом пуше в
+`main` workflow-ом `.github/workflows/pages.yml`; локальные команды описаны в
+[preview/README.md](preview/README.md).
+
 ## Как это работает
 
 Desktop-страница обращается к бэкенду плагина через `ctx.rest`. Бэкенд сканирует `$HERMES_HOME` и
@@ -73,8 +80,8 @@ npm run build:check
 npm run lint
 npm run format:check
 npm run i18n:check
-npm run preview
-npm run preview:build
+npm run preview         # живая песочница превью (http://127.0.0.1:4173)
+npm run preview:build   # статическое превью в dist/preview для GitHub Pages
 ```
 
 Подробнее: [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md), [docs/API.md](docs/API.md),

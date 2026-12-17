@@ -1,5 +1,14 @@
 # Changelog
 
+## [1.0.5] - 2026-12-18
+
+### Added
+
+- GitHub Pages workflow that builds the static preview with `npm run preview:build` and deploys
+  `dist/preview` on pushes to `main`.
+- The CI workflow now builds the static preview, and preview documentation is included in
+  `preview/README.md`.
+
 ## [1.0.4] - 2026-12-18
 
 ### Fixed

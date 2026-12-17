@@ -24,6 +24,8 @@ npm run build:check          # fail if the bundle is stale
 npm run lint                 # eslint
 npm run format:check         # prettier
 npm run i18n:check           # locale parity
+npm run preview              # live preview sandbox
+npm run preview:build        # static preview for GitHub Pages
 ```
 
 A change is not done until all of the above are green.

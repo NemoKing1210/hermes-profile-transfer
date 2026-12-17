@@ -62,6 +62,8 @@ npm run build:check
 npm run lint
 npm run format:check
 npm run i18n:check
+npm run preview             # live preview sandbox
+npm run preview:build       # static preview for GitHub Pages
 ```
 
 The full gate is `just ci`, or all of the above on Windows. A change is not done until it is green.
