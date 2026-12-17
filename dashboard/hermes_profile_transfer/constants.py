@@ -5,7 +5,7 @@ from __future__ import annotations
 import re
 
 PLUGIN_ID = "hermes-profile-transfer"
-VERSION = "1.0.3"
+VERSION = "1.0.4"
 
 PROFILE_ID_RE = re.compile(r"^[a-z0-9][a-z0-9_-]{0,63}$")
 RESERVED_PROFILE_NAMES = frozenset({"hermes", "default", "test", "tmp", "root", "sudo"})

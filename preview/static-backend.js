@@ -68,7 +68,7 @@ function makeFreshState(ctx) {
 function healthPayload(_ctx) {
   return {
     ok: true,
-    version: '1.0.3',
+    version: '1.0.4',
     pluginId: 'hermes-profile-transfer',
     hermesHome: '/home/demo/.hermes',
     profilesRoot: '/home/demo/.hermes/profiles',

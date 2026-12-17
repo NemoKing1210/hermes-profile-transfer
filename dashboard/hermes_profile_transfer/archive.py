@@ -226,9 +226,7 @@ def inspect_structure(archive_path: Path, fmt: str, manifest: dict | None) -> di
         section_id = str(meta.get("sectionId") or "").strip()
         section_name = str(meta.get("sectionName") or "").strip()
         if not (display_name and description and section_id and section_name):
-            raw = _read_member_bytes(
-                archive_path, fmt, f"{name}/profile.yaml", MAX_PROFILE_META_BYTES
-            )
+            raw = _read_member_bytes(archive_path, fmt, f"{name}/profile.yaml", MAX_PROFILE_META_BYTES)
             if raw is not None and len(raw) <= MAX_PROFILE_META_BYTES:
                 try:
                     parsed = parse_profile_meta_text(raw.decode("utf-8-sig"))

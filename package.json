@@ -1,6 +1,6 @@
 {
   "name": "hermes-profile-transfer",
-  "version": "1.0.3",
+  "version": "1.0.4",
   "private": true,
   "type": "module",
   "description": "Desktop half of the Hermes Profile Transfer plugin",
@@ -8,6 +8,7 @@
     "build": "node scripts/build.mjs",
     "build:check": "node scripts/build.mjs --check",
     "test": "node scripts/test-js.mjs",
+    "test:coverage": "node scripts/test-js.mjs --coverage",
     "lint": "eslint \"desktop/src/**/*.js\" \"preview/*.js\" \"scripts/**/*.mjs\" \"tests/js/**/*.js\" --no-error-on-unmatched-pattern",
     "format": "prettier --write \"desktop/src/**\" \"preview/*.js\" \"preview/*.json\" \"scripts/**\" \"tests/js/**\" \"locales/*.json\" \"package.json\"",
     "format:check": "prettier --check \"desktop/src/**\" \"preview/*.js\" \"preview/*.json\" \"scripts/**\" \"tests/js/**\" \"locales/*.json\"",

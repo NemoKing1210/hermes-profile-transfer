@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.4] - 2026-12-18
+
+### Fixed
+
+- CI: formatted the Python source for `ruff format --check` and added the missing
+  `npm run test:coverage` script used by the workflow.
+
 ## [1.0.3] - 2026-12-17
 
 ### Added
